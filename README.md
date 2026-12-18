@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 # KeyStoner: A Projection-Mapped Slideshow Tool for MIT CityScope
 
 This tool allows projection mapping [keystone] of media files. The tool will load, display and save the last position of the mapped object between browser sessions.
